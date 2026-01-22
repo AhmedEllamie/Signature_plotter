@@ -1,0 +1,24 @@
+PROTOCOL ANALYSIS: test2.pcapng
+================================================================================
+
+ALL REQUESTS WITH HEADERS:
+--------------------------------------------------------------------------------
+
+[95] POST /upload
+Time: 1768300126.578072
+From: 192.168.48.41:51116 -> 192.168.48.102:80
+Headers:
+  Content-Length: 5508
+  Content-Type: multipart/form-data; boundary=DXTav1bPm0f0wcxwsqcgq6aGymgfSB
+  Host: 192.168.48.102:80
+  Connection: Keep-Alive
+  User-Agent: Apache-HttpClient/4.5.8 (Java/1.8.0_152)
+  Accept-Encoding: gzip,deflate
+Body length: 157 bytes
+Body preview: --DXTav1bPm0f0wcxwsqcgq6aGymgfSB
+Content-Disposition: form-data; name="clear"
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+/...
+
